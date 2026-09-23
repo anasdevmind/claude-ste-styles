@@ -1,0 +1,13 @@
+{
+  "name": "ste-styles",
+  "owner": { "name": "Anas Okasha", "url": "https://github.com/AnasOkasha-chambaam" },
+  "metadata": { "description": "Simplified Technical English output styles for Claude Code." },
+  "plugins": [
+    {
+      "name": "ste-styles",
+      "source": "./",
+      "description": "ASD-STE100 and Explanatory STE output styles.",
+      "version": "1.0.0"
+    }
+  ]
+}

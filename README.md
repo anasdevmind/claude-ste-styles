@@ -14,7 +14,7 @@ Code, identifiers, paths, commands, and quoted output are not changed.
 Run these 2 commands inside Claude Code:
 
 ```
-/plugin marketplace add AnasOkasha-chambaam/claude-ste-styles
+/plugin marketplace add anasdevmind/claude-ste-styles
 /plugin install ste-styles@ste-styles
 ```
 

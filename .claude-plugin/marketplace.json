@@ -1,6 +1,6 @@
 {
   "name": "ste-styles",
-  "owner": { "name": "Anas Okasha", "url": "https://github.com/AnasOkasha-chambaam" },
+  "owner": { "name": "Anas Okasha", "url": "https://github.com/anasdevmind" },
   "metadata": { "description": "Simplified Technical English output styles for Claude Code." },
   "plugins": [
     {

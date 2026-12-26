@@ -2,8 +2,8 @@
   "name": "ste-styles",
   "version": "1.0.0",
   "description": "Claude Code output styles that write all prose in Simplified Technical English (ASD-STE100).",
-  "author": { "name": "Anas Okasha", "url": "https://github.com/AnasOkasha-chambaam" },
-  "repository": "https://github.com/AnasOkasha-chambaam/claude-ste-styles",
+  "author": { "name": "Anas Okasha", "url": "https://github.com/anasdevmind" },
+  "repository": "https://github.com/anasdevmind/claude-ste-styles",
   "license": "MIT",
   "keywords": ["output-style", "ste100", "simplified-technical-english", "writing"]
 }
